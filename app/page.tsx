@@ -1,15 +1,22 @@
 import Header from "@/app/components/Header";
 import Section from "@/app/components/Section";
+import GravityTags from "@/app/components/GravityTags";
 
 export default function Home() {
   return (
     <>
       <Header />
       <main id="top">
-        <section className="flex min-h-[80vh] flex-col justify-center px-6">
-          <h1 className="text-5xl font-bold">허윤정</h1>
-          <p className="mt-4 text-xl">프론트엔드 개발자</p>
-        </section>
+        <section className="relative h-[calc(100svh-4rem)] overflow-hidden bg-[#101014]">
+          <GravityTags />
+          <div className="pointer-events-none relative z-10 flex h-full items-center justify-start px-6">
+            <h1 className="text-left text-4xl font-extrabold leading-tight text-white md:text-6xl">
+              프론트엔드 개발자
+              <br />
+              허윤정입니다.
+            </h1>
+          </div>
+      </section>
 
         <Section id="about" title="About">TODO</Section>
         <Section id="skills" title="Skills">TODO</Section>
