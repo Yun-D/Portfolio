@@ -10,10 +10,12 @@ export default function Home() {
         <section className="relative h-[calc(100svh-4rem)] overflow-hidden bg-[#101014]">
           <GravityTags />
           <div className="pointer-events-none relative z-10 flex h-full items-center justify-start px-6">
-            <h1 className="text-left text-4xl font-extrabold leading-tight text-white md:text-6xl">
-              프론트엔드 개발자
+            <h1 className="text-left text-4xl font-extrabold leading-tight text-white md:text-4xl">
+              사용자 가까이서 <span className="highlight [--highlight-delay:0.3s]">따뜻한 서비스</span>를 개발하고 싶은
               <br />
-              허윤정입니다.
+              웹 프론트엔드 개발자,
+              <br />
+              <span className="highlight [--highlight-delay:1.0s]">허윤정입니다.</span>
             </h1>
           </div>
       </section>

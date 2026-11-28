@@ -8,8 +8,6 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +21,28 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes highlight {
+  from { background-size: 0% 40%; }
+  to { background-size: 100% 40%; }
+}
+
+@layer components {
+  .highlight {
+    background-image: linear-gradient(#1fcfc699, #1fcfc699);
+    background-repeat: no-repeat;
+    background-position: 0 88%; /* 밑줄 위치(아랫쪽) */
+    background-size: 0% 40%; /* 시작은 안보이게 */
+    padding: 0 0.1em; /* 형광펜이 양옆으로 튀어나오도록 좌우 여백을 조금 줌 */
+    box-decoration-break: clone; /* 줄 바뀔 때 줄마다 따로 칠하게 */
+    animation: highlight 0.8s cubic-bezier(0.65, 0, 0.35, 1) var(--highlight-delay, 0s) forwards; /* 애니메이션 끝나도 남아있도록 */
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .highlight {
+      animation: none;
+      background-size: 100% 40%; /* 동작 줄이기 켰으면 처음부터 칠해진 상태 */
+    }
+  }
 }
