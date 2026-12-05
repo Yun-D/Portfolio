@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import Matter from "matter-js";
 
-const WORDS = ["뜨개질", "꼼꼼한", "감성적인", "INFJ", "다꾸러", "산책 좋아", "렙업중", "정보수집가"];
+const WORDS = ["뜨개질 좋아", "기록러버", "주크박스", "INFJ", "다꾸러", "산책 좋아", "렙업중", "정보수집가"];
 
 const COLORS = [
   "bg-[#ff8a5c] text-[#1a0d06]",
