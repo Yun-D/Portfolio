@@ -198,7 +198,7 @@ export default function GravityTags() {
             if (el) tagRefs.current[i] = el;
           }}
           data-tag={i}
-          className={`invisible absolute left-0 top-0 h-10 cursor-grab touch-none whitespace-nowrap rounded-full px-[18px] text-[15px] font-bold leading-10 will-change-transform shadow-[inset_0_1px_0_#ffffff40,0_6px_14px_#0007] ${COLORS[i % COLORS.length]}`}
+          className={`invisible absolute left-0 top-0 h-10 cursor-grab touch-none whitespace-nowrap rounded-full px-4.5 text-[15px] font-bold leading-10 will-change-transform shadow-[inset_0_1px_0_#ffffff40,0_6px_14px_#0007] ${COLORS[i % COLORS.length]}`}
         >
           {word}
         </div>

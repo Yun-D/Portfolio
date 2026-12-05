@@ -7,7 +7,7 @@ export default function Home() {
     <>
       <Header />
       <main id="top">
-        <section className="relative h-svh overflow-hidden bg-[#101014]">
+        <section data-header="dark" className="relative h-svh overflow-hidden bg-[#101014]">
           <GravityTags />
           <div className="pointer-events-none relative z-10 flex h-full items-center justify-start px-6">
             <h1 className="text-left text-4xl font-extrabold leading-tight text-white md:text-4xl">
