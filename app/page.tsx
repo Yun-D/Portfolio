@@ -1,6 +1,9 @@
 import Header from "@/app/components/Header";
 import Section from "@/app/components/Section";
 import GravityTags from "@/app/components/GravityTags";
+import Marquee from "@/app/components/Marquee";
+
+const STACK = ["React", "TypeScript", "JavaScript" , "Next.js", "TailwindCSS", "Zustand", "redux", "styled-components", "css-modules", "git", "figma", "vercel"];
 
 export default function Home() {
   return (
@@ -21,7 +24,9 @@ export default function Home() {
       </section>
 
         <Section id="about" title="About">TODO</Section>
-        <Section id="skills" title="Skills">TODO</Section>
+        <Section id="skills" title="Skills">
+          <Marquee items={STACK} />
+        </Section>
         <Section id="projects" title="Projects">TODO</Section>
         <Section id="contact" title="Contact">TODO</Section>
       </main>
