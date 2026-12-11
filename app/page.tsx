@@ -26,11 +26,12 @@ export default function Home() {
         <Section id="about" title="About">TODO</Section>
         <Section id="skills" title="Skills">
           <Marquee items={STACK} />
+
         </Section>
         <Section id="projects" title="Projects">TODO</Section>
-        <Section id="contact" title="Contact">TODO</Section>
+        <Section theme="dark" id="contact" title="Contact">TODO</Section>
       </main>
-      <footer className="px-6 py-10 text-sm">© 2026 허윤정</footer>
+      <footer data-header="dark" className="px-6 py-10 text-sm bg-[#101014] text-white/60 border-t border-white/10">© 2026 허윤정</footer>
     </>
   );
 }
